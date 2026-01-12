@@ -1,0 +1,32 @@
+[
+    {
+        "nombre": "juguete patito",
+        "categoria": "entretencion",
+        "precio": 5000,
+        "nombre_proveedor": "mascotitas"
+    },
+    {
+        "nombre": "arena_sanitaria",
+        "categoria": "higiene",
+        "precio": 6000,
+        "nombre_proveedor": "arenita"
+    },
+    {
+        "nombre": "arena_sanitaria",
+        "categoria": "higiene",
+        "precio": 6000,
+        "nombre_proveedor": "arenita"
+    },
+    {
+        "nombre": "mantas",
+        "categoria": "accesorio",
+        "precio": 6000,
+        "nombre_proveedor": "arenita"
+    },
+    {
+        "nombre": "palita_aseo",
+        "categoria": "higiene",
+        "precio": 2000,
+        "nombre_proveedor": "arenita"
+    }
+]
